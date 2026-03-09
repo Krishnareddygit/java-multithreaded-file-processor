@@ -28,19 +28,22 @@ class FileProcessor implements Callable<FileResult> {
         int lineCount = 0;
         int wordCount = 0;
 
-        BufferedReader br = new BufferedReader(new FileReader(file));
-        String line;
+        try (BufferedReader br = new BufferedReader(new FileReader(file))) {
 
-        while ((line = br.readLine()) != null) {
-            lineCount++;
+            String line;
 
-            String[] words = line.trim().split("\\s+");
-            if (!line.trim().isEmpty()) {
-                wordCount += words.length;
+            while ((line = br.readLine()) != null) {
+                lineCount++;
+
+                String[] words = line.trim().split("\\s+");
+                if (!line.trim().isEmpty()) {
+                    wordCount += words.length;
+                }
             }
-        }
 
-        br.close();
+        } catch (IOException e) {
+            throw new RuntimeException("Error reading file: " + file.getName());
+        }
 
         return new FileResult(file.getName(), lineCount, wordCount);
     }
@@ -50,7 +53,7 @@ public class multiThreads {
 
     public static void main(String[] args) throws Exception {
 
-        String directoryPath = "files"; // folder containing text files
+        String directoryPath = "files";
 
         File directory = new File(directoryPath);
         File[] files = directory.listFiles((dir, name) -> name.endsWith(".txt"));
