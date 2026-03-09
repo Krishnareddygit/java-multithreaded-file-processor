@@ -1,0 +1,3 @@
+APIs enable communication between systems
+REST APIs use HTTP protocols
+JSON is common for data exchange

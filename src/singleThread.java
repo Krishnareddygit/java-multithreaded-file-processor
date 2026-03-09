@@ -34,10 +34,10 @@ public class singleThread {
                 e.printStackTrace();
 
             }
-
-            long endTime = System.nanoTime();
-            long execTime = (endTime - startTime) / 1_000_000;
-            System.out.println("Total execution Time : " + execTime + " ms");
         }
+        long endTime = System.nanoTime();
+        long execTime = (endTime - startTime) / 1_000_000;
+        System.out.println("Total execution Time : " + execTime + " ms");
     }
+
 }

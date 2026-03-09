@@ -1,0 +1,3 @@
+AtomicInteger is used for thread safe operations.
+Multiple threads can update values safely.
+It avoids synchronization overhead.

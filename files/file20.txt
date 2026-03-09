@@ -1,0 +1,3 @@
+Multithreading improves application performance
+Thread pools manage concurrent tasks
+ExecutorService simplifies thread management

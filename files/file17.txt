@@ -1,0 +1,3 @@
+Version control systems track code changes
+Git is widely used in software projects
+Repositories store project history

@@ -1,0 +1,3 @@
+ExecutorService manages thread pools in Java.
+It simplifies concurrent programming.
+Thread pools help reuse worker threads efficiently.

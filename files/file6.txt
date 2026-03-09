@@ -1,0 +1,3 @@
+BufferedReader reads text efficiently from files.
+It uses an internal buffer to reduce disk access.
+This makes file reading faster than FileReader alone.

@@ -1,0 +1,3 @@
+Distributed systems run across multiple machines
+Fault tolerance improves reliability
+Load balancing distributes traffic
