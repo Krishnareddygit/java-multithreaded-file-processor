@@ -1,3 +1,0 @@
-Big data systems process massive datasets
-Hadoop and Spark enable large scale analytics
-Data pipelines process streaming information

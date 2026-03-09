@@ -1,3 +1,0 @@
-Mobile applications run on smartphones
-Android development uses Java and Kotlin
-User experience is very important

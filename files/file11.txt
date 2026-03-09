@@ -1,3 +1,0 @@
-Cloud computing enables scalable systems
-AWS Azure and Google Cloud are popular
-Containers improve deployment

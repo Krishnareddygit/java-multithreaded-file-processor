@@ -1,3 +1,0 @@
-Testing improves software quality
-Unit tests verify individual components
-Integration tests verify system behavior

@@ -1,2 +1,0 @@
-Concurrency allows tasks to run in parallel
-Java provides ExecutorService

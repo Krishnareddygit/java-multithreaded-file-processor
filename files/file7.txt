@@ -1,3 +1,0 @@
-Concurrency allows multiple tasks to run at the same time.
-Java provides many concurrency utilities.
-ExecutorService is one of the most commonly used tools.

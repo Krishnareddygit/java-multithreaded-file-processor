@@ -1,3 +1,0 @@
-Thread pools improve performance in concurrent applications.
-They reduce the cost of thread creation.
-Executors class provides factory methods to create pools.

@@ -1,3 +1,0 @@
-DevOps improves collaboration between teams
-Automation speeds up deployment
-Continuous integration improves quality

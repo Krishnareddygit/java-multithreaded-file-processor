@@ -1,3 +1,0 @@
-The JVM manages memory and execution of Java programs.
-It provides platform independence.
-Java bytecode runs on any system with a JVM.

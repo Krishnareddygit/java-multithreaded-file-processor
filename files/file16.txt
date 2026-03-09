@@ -1,3 +1,0 @@
-Web development uses HTML CSS and JavaScript
-Frontend frameworks simplify UI development
-Backend services handle business logic
